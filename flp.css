@@ -190,11 +190,12 @@ body::after {
 	padding: 20px 30px;
 }
 
-.logo {
-	display: flex;
-	align-items: center;
-	text-decoration: none;
-	position: relative;
+.logo{
+  width:150px;
+  height:150px;
+  background-image: url("logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 .logo-icon {
